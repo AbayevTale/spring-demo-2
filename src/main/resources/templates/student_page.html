@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<link rel="stylesheet" th:href="@{/style/style.css}" />
+<head>
+    <meta charset="UTF-8">
+    <title>My Website</title>
+</head>
+<body>
+<h1 th:text="#{greetings} + ' ' +  ${name} "></h1>
+<p>This is the student page.</p>
+</body>
+</html>

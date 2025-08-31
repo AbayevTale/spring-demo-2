@@ -1,0 +1,29 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001_create_user_table
+      author: Tale
+      changes:
+        - createTable:
+            tableName: users
+            columns:
+              - column:
+                  name: id
+                  type: BIGINT
+              - column:
+                  name: name
+                  type: VARCHAR(255)
+              - column:
+                  name: surname
+                  type: VARCHAR(255)
+              - column:
+                  name: status
+                  type: VARCHAR(255)
+              - column:
+                  name: created_date
+                  type: TIMESTAMP(3)
+                  defaultValue: now()
+              - column:
+                  name: updated_date
+                  type:  TIMESTAMP(3)
+                  defaultValue: now()
+            remarks: This is user table

@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: spring-demo-2
+    env: dev
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://${DATABASE_URL}
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  liquibase:
+    change-log: classpath:liquibase/changelog-master.yaml
+    contexts:
+logging:
+  level:
+    org.springframework.transaction: debug
+    ROOT: info
+    az.edu.turing: debug
+  file:
+    name: log.txt
+    path: /
+
+application:
+  name: Test
+  age: 25
+  secret-key: ${SECRET_KEY:MUAzJC10dXJpbmctYWNhZGVteS1zZWNyZXQtITIjNA==1234567654321esdfdsfdss}
+
+
+server:
+  port: 8080

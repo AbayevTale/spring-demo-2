@@ -1,0 +1,27 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: spring-demo-2
+    env: dev
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  liquibase:
+    change-log: classpath:liquibase/changelog-master.yaml
+
+
+logging:
+  level:
+    ROOT: info
+    az.edu.turing: debug
+    org.springframework.transaction: debug
+
+

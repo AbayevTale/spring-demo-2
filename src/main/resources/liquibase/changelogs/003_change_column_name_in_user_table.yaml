@@ -1,0 +1,13 @@
+databaseChangeLog:
+  -  changeSet:
+       id:  003_change_column_name_in_user_table
+       author:  Rasul
+       changes:
+         - renameColumn:
+             newColumnName:  created_at
+             oldColumnName:  created_date
+             tableName: users
+         - renameColumn:
+             newColumnName: updated_at
+             oldColumnName: updated_date
+             tableName: users
